@@ -1,0 +1,8 @@
+{
+  "name": "Museum Rules Flyer Maker",
+  "description": "Customize rules, venue name, illustrations & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
